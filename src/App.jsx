@@ -53,7 +53,6 @@ export default function App() {
     <main className="page">
       <header className="head">
         <h1>Support tickets</h1>
-        <p className="sub">Change a ticket’s status from the list. Changes are saved to the server.</p>
       </header>
 
       <div className="filters" role="group" aria-label="Filter by status">
